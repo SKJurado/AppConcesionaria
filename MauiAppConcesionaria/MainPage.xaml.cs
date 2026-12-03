@@ -3,11 +3,10 @@ using MauiAppConcesionaria.Models;
 
 namespace MauiAppConcesionaria
 {
-    // Pagina de DETALLE: CRUD de un vehiculo de la marca seleccionada
     public partial class MainPage : ContentPage
     {
         private Vehiculos vehiculos;
-        private int marcaId;     // Id del maestro al que pertenece el vehiculo
+        private int marcaId; 
 
         public MainPage(Vehiculo vehiculo, int marcaId)
         {
@@ -21,12 +20,11 @@ namespace MauiAppConcesionaria
 
             if (vehiculo != null)
             {
-                // modo edicion
                 MostrarVehiculo(vehiculo);
             }
             else
             {
-                // modo creacion
+
                 LimpiarCampos();
             }
         }
@@ -81,7 +79,6 @@ namespace MauiAppConcesionaria
             {
                 Vehiculo vehiculo = vehiculos.LeerPorId(Convert.ToInt32(IdEntry.Text));
 
-                // Solo se muestran vehiculos de la marca actual
                 if (vehiculo != null && vehiculo.MarcaId == marcaId)
                 {
                     MostrarVehiculo(vehiculo);
@@ -144,7 +141,7 @@ namespace MauiAppConcesionaria
 
         private void cmdVolver_Clicked(object sender, EventArgs e)
         {
-            // regresar a la pagina maestro (alli se refresca la lista)
+
             Navigation.PopAsync();
         }
     }

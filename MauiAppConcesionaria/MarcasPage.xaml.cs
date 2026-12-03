@@ -3,11 +3,11 @@ using MauiAppConcesionaria.Models;
 
 namespace MauiAppConcesionaria;
 
-public partial class Maestro : ContentPage
+public partial class MarcasPage : ContentPage
 {
     Marcas marcas;
 
-    public Maestro()
+    public MarcasPage()
     {
         InitializeComponent();
         marcas = new Marcas("concesionaria.db");
@@ -117,7 +117,6 @@ public partial class Maestro : ContentPage
         }
     }
 
-    // Lista todas las marcas en la parte de abajo
     private void cmdVerMarcas_Clicked(object sender, EventArgs e)
     {
         try
@@ -134,7 +133,6 @@ public partial class Maestro : ContentPage
         }
     }
 
-    // Al tocar una marca de la lista se cargan sus datos en los campos
     private void MarcasCollectionView_SelectionChanged(object sender, SelectionChangedEventArgs e)
     {
         Marca marcaSeleccionada = (Marca)e.CurrentSelection.FirstOrDefault();

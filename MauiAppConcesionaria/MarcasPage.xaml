@@ -2,12 +2,11 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              xmlns:models="clr-namespace:MauiAppConcesionaria.Models"
-             x:Class="MauiAppConcesionaria.Maestro"
+             x:Class="MauiAppConcesionaria.MarcasPage"
              >
 
     <Grid RowDefinitions="Auto,Auto,*,Auto" Padding="30,10" RowSpacing="8">
 
-        <!-- Fila 0: datos de la marca -->
         <VerticalStackLayout Grid.Row="0" Spacing="10">
             <Label Text="Catalogo de Marcas"
                    FontSize="20"
@@ -30,11 +29,9 @@
             <Button x:Name="cmdVerMarcas" Text="Ver todas las marcas" Clicked="cmdVerMarcas_Clicked"/>
         </VerticalStackLayout>
 
-        <!-- Fila 1: titulo de la lista -->
         <Label Grid.Row="1" Text="Marcas registradas (toque una para editarla)"
                FontAttributes="Bold" Margin="0,8,0,0"/>
 
-        <!-- Fila 2: lista de marcas -->
         <CollectionView Grid.Row="2"
                         x:Name="MarcasCollectionView"
                         SelectionMode="Single"
@@ -54,8 +51,7 @@
             </CollectionView.ItemTemplate>
         </CollectionView>
 
-        <!-- Fila 3: volver al menu -->
         <Button Grid.Row="3" x:Name="cmdVolver" Text="Volver al Menú"
-                BackgroundColor="Gray" Clicked="cmdVolver_Clicked"/>
+                Clicked="cmdVolver_Clicked"/>
     </Grid>
 </ContentPage>

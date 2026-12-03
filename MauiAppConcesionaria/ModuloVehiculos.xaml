@@ -3,7 +3,7 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              xmlns:models="clr-namespace:MauiAppConcesionaria.Models"
              x:Class="MauiAppConcesionaria.ModuloVehiculos"
-             Title="Módulo de Vehículos">
+>
 
     <Grid RowDefinitions="Auto,Auto,Auto,*,Auto,Auto" Padding="30,10" RowSpacing="10">
 

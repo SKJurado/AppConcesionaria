@@ -58,7 +58,6 @@ namespace MauiAppConcesionaria.Data
             return SqliteConnection.Execute(sql, marca) > 0;
         }
 
-        //Eliminar primero la marca y todo sus vehiculo primero el detalle y luego el maestro
 
         public bool Eliminar(int id)
         {

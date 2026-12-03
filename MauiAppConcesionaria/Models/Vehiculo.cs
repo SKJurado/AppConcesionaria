@@ -4,7 +4,6 @@ using System.Text;
 
 namespace MauiAppConcesionaria.Models
 {
-    //Detalle
     public class Vehiculo
     {
         public int Id { get; set; }
@@ -15,8 +14,7 @@ namespace MauiAppConcesionaria.Models
         public double Precio { get; set; }
         public double Kilometraje { get; set; }
 
-        //Texto para lista de maestro
-        public string Resumen => $"{Modelo} {Anio} - {Color} - ${Precio:N2}";
+        public string Resumen => $"{Modelo} {Anio} - {Color} - ${Precio:N2} - {Kilometraje:N1} km";
 
 
     }
