@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppConcesionaria.MainPage"
+             >
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="15">
+
+            <Label
+                Text="Vehículos de la Concesionaria"
+                SemanticProperties.HeadingLevel="Level1"
+                FontSize="28"
+                HorizontalOptions="Center" />
+
+            <Label x:Name="MarcaLabel" FontAttributes="Bold" HorizontalOptions="Center" />
+
+            <Label Text="Id" />
+            <Entry x:Name="IdEntry" Placeholder="Ingrese el Id del vehículo" Keyboard="Numeric" />
+
+            <Label Text="Id de la Marca (maestro)" />
+            <Entry x:Name="MarcaIdEntry" IsReadOnly="True" />
+
+            <Label Text="Modelo" />
+            <Entry x:Name="ModeloEntry" Placeholder="Ingrese el modelo (Ej: Corolla)" />
+
+            <Label Text="Año" />
+            <Entry x:Name="AnioEntry" Placeholder="Ingrese el año (Ej: 2024)" Keyboard="Numeric" />
+
+            <Label Text="Color" />
+            <Entry x:Name="ColorEntry" Placeholder="Ingrese el color" />
+
+            <Label Text="Precio" />
+            <Entry x:Name="PrecioEntry" Placeholder="Ingrese el precio" Keyboard="Numeric" />
+
+            <Label Text="Kilometraje" />
+            <Entry x:Name="KilometrajeEntry" Placeholder="Ingrese el kilometraje (0 si es nuevo)" Keyboard="Numeric" />
+
+            <Button x:Name="cmdCrear" Text="Insertar Vehículo" Clicked="cmdCrear_Clicked" />
+            <Button x:Name="cmdLeer" Text="Leer Vehículo" Clicked="cmdLeer_Clicked" />
+            <Button x:Name="cmdActualizar" Text="Actualizar Vehículo" Clicked="cmdActualizar_Clicked" />
+            <Button x:Name="cmdBorrar" Text="Borrar Vehículo" Clicked="cmdBorrar_Clicked" />
+
+            <Button x:Name="cmdVolver" Text="Volver a la página de Marcas" Clicked="cmdVolver_Clicked" Margin="0,0,0,20" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

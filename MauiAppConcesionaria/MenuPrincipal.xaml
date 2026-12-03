@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppConcesionaria.MenuPrincipal"
+             >
+
+    <VerticalStackLayout Padding="30,60,30,0" Spacing="20">
+
+        <Label Text="Concesionaria de Autos"
+               FontSize="28"
+               HorizontalOptions="Center"
+               Margin="0,0,0,10" />
+
+        <Button x:Name="cmdMarcas"
+                Text="Módulo de Marcas"
+                CornerRadius="10"
+                HeightRequest="50"
+                Clicked="cmdMarcas_Clicked" />
+
+        <Button x:Name="cmdVehiculos"
+                Text="Módulo de Vehículos"
+                CornerRadius="10"
+                HeightRequest="50"
+                Clicked="cmdVehiculos_Clicked" />
+
+    </VerticalStackLayout>
+</ContentPage>

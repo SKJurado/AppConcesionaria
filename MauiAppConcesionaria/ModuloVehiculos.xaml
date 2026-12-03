@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:models="clr-namespace:MauiAppConcesionaria.Models"
+             x:Class="MauiAppConcesionaria.ModuloVehiculos"
+             Title="Módulo de Vehículos">
+
+    <Grid RowDefinitions="Auto,Auto,Auto,*,Auto,Auto" Padding="30,10" RowSpacing="10">
+
+        <Label Grid.Row="0" Text="Seleccione una marca" FontSize="18" FontAttributes="Bold" />
+
+        <Picker Grid.Row="1"
+                x:Name="MarcaPicker"
+                Title="Marca"
+                ItemDisplayBinding="{Binding Nombre}"
+                SelectedIndexChanged="MarcaPicker_SelectedIndexChanged" />
+
+        <Label Grid.Row="2" x:Name="InfoLabel" Text="Vehículos de la marca (toque uno para editarlo)"
+               FontAttributes="Bold" />
+
+        <CollectionView Grid.Row="3"
+                        x:Name="VehiculosCollectionView"
+                        SelectionMode="Single"
+                        SelectionChanged="VehiculosCollectionView_SelectionChanged">
+            <CollectionView.EmptyView>
+                <Label Text="Sin vehículos para mostrar" TextColor="Gray" HorizontalOptions="Center" />
+            </CollectionView.EmptyView>
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="models:Vehiculo">
+                    <Label Text="{Binding Resumen}" Padding="0,6" />
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Button Grid.Row="4" x:Name="cmdNuevoVehiculo" Text="Nuevo Vehículo"
+                CornerRadius="10" Clicked="cmdNuevoVehiculo_Clicked" />
+        <Button Grid.Row="5" x:Name="cmdVolver" Text="Volver al Menú"
+        CornerRadius="10" BackgroundColor="Gray" Clicked="cmdVolver_Clicked" />
+    </Grid>
+</ContentPage>
